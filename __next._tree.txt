@@ -1,4 +1,4 @@
 :HL["/squad-on-brand-site/_next/static/chunks/1mvr0t5-i3f8f.css","style"]
 :HL["/squad-on-brand-site/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"6PtL5c1DhosPKv_0l1MM2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"g-mA8PFZfxRe_1o9PTvdH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
